@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fast Shippers | Expedited Delivery & VIP Transport</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-slate-50 text-gray-900 font-sans">
+
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-blue-700 tracking-tighter italic">FAST SHIPPERS</div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#services" class="hover:text-blue-600 transition">Services</a>
+                <a href="#coverage" class="hover:text-blue-600 transition">Coverage</a>
+                <a href="#vip" class="hover:text-blue-600 transition">VIP Travel</a>
+            </div>
+            <a href="tel:5551234567" class="bg-blue-600 text-white px-6 py-2 rounded-full font-bold hover:bg-blue-700 transition">Call Now</a>
+        </div>
+    </nav>
+
+    <header class="relative bg-slate-900 text-white py-24 overflow-hidden">
+        <div class="absolute inset-0 opacity-20 bg-[url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&q=80')] bg-cover bg-center"></div>
+        <div class="relative max-w-7xl mx-auto px-4 text-center">
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6 italic uppercase tracking-tight">Got it there yesterday.</h1>
+            <p class="text-xl md:text-2xl mb-10 text-slate-300 max-w-2xl mx-auto">
+                Expedited same-day delivery for standard to large items. Received by 10 AM, delivered by tonight.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <button class="bg-blue-500 hover:bg-blue-600 text-white px-8 py-4 rounded-lg text-lg font-bold transition">Book a Delivery</button>
+                <button class="bg-white hover:bg-gray-100 text-slate-900 px-8 py-4 rounded-lg text-lg font-bold transition">VIP Passenger Service</button>
+            </div>
+        </div>
+    </header>
+
+    <section id="services" class="py-20 max-w-7xl mx-auto px-4">
+        <div class="grid md:grid-cols-3 gap-12">
+            <div class="p-8 bg-white rounded-2xl shadow-sm border-b-4 border-blue-500">
+                <i class="fa-solid fa-bolt text-4xl text-blue-500 mb-6"></i>
+                <h3 class="text-xl font-bold mb-3">Same-Day Guarantee</h3>
+                <p class="text-gray-600">Items received before 10 AM are delivered the same day. No excuses, just speed.</p>
+            </div>
+            <div class="p-8 bg-white rounded-2xl shadow-sm border-b-4 border-blue-500">
+                <i class="fa-solid fa-box-open text-4xl text-blue-500 mb-6"></i>
+                <h3 class="text-xl font-bold mb-3">Large Item Handling</h3>
+                <p class="text-gray-600">Standard to large size items. Furniture, equipment, or bulk shipments—we move it all.</p>
+            </div>
+            <div class="p-8 bg-white rounded-2xl shadow-sm border-b-4 border-blue-500">
+                <i class="fa-solid fa-map-location-dot text-4xl text-blue-500 mb-6"></i>
+                <h3 class="text-xl font-bold mb-3">Tri-State Coverage</h3>
+                <p class="text-gray-600">Serving all of Virginia, plus key hubs in Maryland and North Carolina.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="vip" class="bg-blue-50 py-20">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2">
+                <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&q=80" alt="VIP Car Service" class="rounded-3xl shadow-2xl">
+            </div>
+            <div class="md:w-1/2">
+                <span class="text-blue-600 font-bold tracking-widest uppercase">Premium Travel</span>
+                <h2 class="text-4xl font-bold mt-2 mb-6">Our VIP Passenger Service</h2>
+                <p class="text-lg text-gray-700 mb-8 leading-relaxed">
+                    Need to get to a business meeting in Raleigh or a weekend event in Baltimore? We offer professional, long-distance passenger transport. Skip the airport lines and travel in comfort with our dedicated VIP drivers.
+                </p>
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-check text-green-500"></i> Long-distance regional routes</li>
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-check text-green-500"></i> Private, professional chauffeurs</li>
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-check text-green-500"></i> Door-to-door pick up and drop off</li>
+                </ul>
+                <button class="bg-slate-900 text-white px-8 py-3 rounded-lg font-bold hover:bg-slate-800 transition">Inquire About VIP Travel</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 text-center px-4">
+        <h2 class="text-3xl font-bold mb-4">Ready to Ship?</h2>
+        <p class="mb-8 text-gray-600 italic font-medium text-lg">"Your items aren't just cargo. They're your business."</p>
+        <div class="bg-white p-8 rounded-2xl shadow-lg max-w-xl mx-auto">
+            <form class="grid gap-4 text-left">
+                <div>
+                    <label class="block text-sm font-bold mb-1">Pick-up Location</label>
+                    <input type="text" placeholder="City, State" class="w-full p-3 border rounded-md">
+                </div>
+                <div>
+                    <label class="block text-sm font-bold mb-1">Item Size</label>
+                    <select class="w-full p-3 border rounded-md text-gray-500">
+                        <option>Standard Package</option>
+                        <option>Large/Oversized Item</option>
+                        <option>VIP Passenger Request</option>
+                    </select>
+                </div>
+                <button type="submit" class="bg-blue-600 text-white font-bold py-4 rounded-md mt-4 hover:bg-blue-700 transition">Get Instant Quote</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-slate-400 py-12 px-4">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between border-t border-slate-800 pt-8">
+            <p>&copy; 2024 Fast Shippers. All Rights Reserved.</p>
+            <div class="flex gap-6 mt-4 md:mt-0">
+                <a href="#" class="hover:text-white">Virginia Hub</a>
+                <a href="#" class="hover:text-white">NC/MD Routes</a>
+                <a href="#" class="hover:text-white">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
